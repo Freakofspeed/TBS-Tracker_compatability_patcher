@@ -1,0 +1,23 @@
+# Compiled APKs and signing keys
+*.apk
+*.apks
+*.aab
+*.keystore
+*.jks
+
+# Java build/patch tools
+*.jar
+
+# Android SDK Platform-Tools binaries
+*.exe
+*.dll
+adb
+fastboot
+platform-tools/
+
+# Temporary Apktool decompile output
+tbs_unpacked/
+
+# OS files
+.DS_Store
+Thumbs.db
