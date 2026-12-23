@@ -2,7 +2,7 @@
 
 An unofficial manifest patch guide and Windows PowerShell installer to get the legacy **Team BlackSheep TBS Tracker** app (`v1.1.2`, released August 2017) working on modern Android devices.
 
-> **Disclaimer:** This is an unofficial community workaround for legacy hardware compatibility and is not affiliated with or endorsed by Team BlackSheep. **Only tested on a Pixel 7 running Android 17.** Use at your own risk.
+> **Disclaimer:** This is an unofficial community workaround for legacy hardware compatibility and is not affiliated with or endorsed by Team BlackSheep. **Only tested on a Pixel 7 running Android 17.** Use at your own risk. The installer uninstalls any existing TBS Tracker app before installing the patched version. Uninstalling may erase the app's saved settings and other data, so back up anything important first and be prepared to set the app up again.
 
 ---
 
